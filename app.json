@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "Assistente de Manutenção DHL-Troubleshooting",
+    "slug": "assistente-manutencao-dhl",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/app_icon.png",
+    "splash": {
+      "image": "./assets/dhl_logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "android": {
+      "package": "com.nelsonjr.troubleshooting",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/app_icon.png",
+        "backgroundColor": "#ffd400"
+      }
+    },
+    "assetBundlePatterns": [
+      "assets/*"
+    ],
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    }
+  }
+}
